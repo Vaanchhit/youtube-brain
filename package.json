@@ -1,0 +1,13 @@
+{
+  "name": "youtube-brain",
+  "private": true,
+  "workspaces": [
+    "extension"
+  ],
+  "scripts": {
+    "dev:extension": "npm --workspace extension run dev",
+    "build:extension": "npm --workspace extension run build",
+    "test:backend": "cd backend && pytest",
+    "lint:backend": "cd backend && ruff check app tests"
+  }
+}
