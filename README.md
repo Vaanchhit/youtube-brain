@@ -81,3 +81,4 @@ Recommendations are data-driven:
 - Similar watched videos: topic, entity, keyword, creator, and embedding similarity.
 - New videos to watch: currently ranks any catalog videos not yet watched by the user. External YouTube discovery candidates can be added later without changing the retrieval core.
 - Collaborative filtering is intentionally isolated as a future model layer, not required for the first local single-user build.
+# youtube-brain
